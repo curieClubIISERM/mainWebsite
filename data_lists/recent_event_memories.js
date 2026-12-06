@@ -1,7 +1,7 @@
 export const images = [
     {
         src: "assests/events_images/instlabtour.webp",
-        alt: "Foundation Day "
+        alt: "INST LAB TOUR "
     },
     {
         src: "assests/events_images/Foundation_Day.webp",
