@@ -5,14 +5,14 @@ export const coordinators = [
         image: "assests/Coordinaters_images/Ashwani_ProfPic.webp"
     },
     {
-        name: "Subodh J Toshikhane",
+        name: "payal",
         position: "Co-convener",
-        image: "assests/Coordinaters_images/Subodh2_ProfPic.webp"
+        image: "assests/Coordinaters_images/payal_ProfPic.webp"
     },
     {
-       name: "Garima Saini",
+       name: "Rahul Dudi",
        position: "Co-convener",
-       image: "assests/Coordinaters_images/Garima_ProfPic.webp"
+       image: "assests/Coordinaters_images/Rahul_ProfPic.webp"
     }
 ];
 
