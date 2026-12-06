@@ -2,7 +2,7 @@ export const coordinators = [
     {
         name: "Ashwani kushwaha",
         position: "Convener",
-        image: "assests/Coordinaters_images/Ashwani_ProfPic(1).webp"
+        image: "assests/Coordinaters_images/Ashwani_ProfPic.webp"
     },
     {
         name: "Subodh J Toshikhane",
