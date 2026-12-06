@@ -12,7 +12,7 @@ export const coordinators = [
     {
        name: "Rahul Dudi",
        position: "Co-convener",
-       image: "assests/Coordinaters_images/Rahul_ProfPic.webp"
+       image: "assests/Coordinaters_images/rahul_ProfPic.webp"
     }
 ];
 
