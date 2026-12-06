@@ -5,7 +5,7 @@ export const coordinators = [
         image: "assests/Coordinaters_images/Ashwani_ProfPic.webp"
     },
     {
-        name: "payal",
+        name: "Payal",
         position: "Co-convener",
         image: "assests/Coordinaters_images/payal_ProfPic.webp"
     },
