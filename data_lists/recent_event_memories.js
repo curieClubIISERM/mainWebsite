@@ -1,5 +1,9 @@
 export const images = [
     {
+        src: "assests/events_images/foundation_day_2026.webp",
+        alt: "FOUNDATION DAY 2025 "
+    },
+    {
         src: "assests/events_images/instlabtour.webp",
         alt: "INST LAB TOUR "
     },
