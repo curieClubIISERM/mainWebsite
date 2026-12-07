@@ -1,5 +1,36 @@
 import { drive } from "../js/utility.js";
 export const molecules = {
+    Riboflavin: {
+        moleculeName: "riboflavin",
+        publishDate: "2026-12-07",
+        publishTime: "22:30",
+        credits: {
+            Writer: "AK(Ms25)",
+            Designer: "rahul (MS25)",
+            Editor: "Ashwani (MS25)"
+        },
+        slides: {
+            slide1: "../assests/MOTW/Riboflavin/1.webp",
+            slide2: "../assests/MOTW/Riboflavin/2.webp",
+            slide3: "../assests/MOTW/Riboflavin/3.webp",
+            slide4: "../assests/MOTW/Riboflavin/4.webp",
+            slide5: "../assests/MOTW/Riboflavin/5.webp",
+            slide6: "../assests/MOTW/Riboflavin/6.webp",
+            slide7: "../assests/MOTW/Riboflavin/7.webp",
+            slide8: "../assests/MOTW/Riboflavin/8.webp",
+            slide9: "../assests/MOTW/Riboflavin/9.webp",
+            slide10: "../assests/MOTW/Riboflavin/10.webp",
+            slide11: "../assests/MOTW/Riboflavin/11.webp",
+            
+        },
+        pdfLink: drive.toDownload("https://drive.google.com/file/d/1xpoNxIBbi3Y7SEdOVaTKi5qZY7KGznam/view?usp=sharing"),
+        "references": [
+            {
+                "linkTitle": "wikipidia",
+                "link": "https://en.wikipedia.org/wiki/Riboflavin"
+            }
+        ]
+    },
     isoamylAcetate: {
         moleculeName: "Isoamyl Acetate",
         publishDate: "2025-12-28",
