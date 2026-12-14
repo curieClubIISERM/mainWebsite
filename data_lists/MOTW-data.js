@@ -1,5 +1,36 @@
 import { drive } from "../js/utility.js";
 export const molecules = {
+    Taxol: {
+        moleculeName: "Taxol",
+        publishDate: "2026-12-07",
+        publishTime: "22:30",
+        credits: {
+            Writer: "Tejasvi(Ms26)",
+            Designer: "Tejasvi (MS26)",
+            Editor: "Ashwani (MS25)"
+        },
+        slides: {
+            slide1: "../assests/MOTW/Taxol/1.webp",
+            slide2: "../assests/MOTW/Taxol/2.webp",
+            slide3: "../assests/MOTW/Taxol/3.webp",
+            slide4: "../assests/MOTW/Taxol/4.webp",
+            slide5: "../assests/MOTW/Taxol/5.webp",
+            slide6: "../assests/MOTW/Taxol/6.webp",
+            slide7: "../assests/MOTW/Taxol/7.webp",
+            slide8: "../assests/MOTW/Taxol/8.webp",
+            slide9: "../assests/MOTW/Taxol/9.webp",
+            slide10: "../assests/MOTW/Taxol/10.webp",
+            slide11: "../assests/MOTW/Taxol/11.webp",
+            
+        },
+        pdfLink: drive.toDownload("https://drive.google.com/file/d/1Ls86yggbiBWtoUuQY_zMddYruj6c3Mzm/view?usp=drive_link"),
+        "references": [
+            {
+                "linkTitle": "wikipidia",
+                "link": "https://en.wikipedia.org/wiki/Paclitaxel"
+            }
+        ]
+    },
     Riboflavin: {
         moleculeName: "riboflavin",
         publishDate: "2026-12-07",
