@@ -1,5 +1,40 @@
 import { drive } from "../js/utility.js";
 export const molecules = {
+    Nicotine: {
+        moleculeName: "Nicotine",
+        publishDate: "2026-12-21",
+        publishTime: "13:45",
+        credits: {
+            Writer: "Ninad(Ms26)",
+            Designer: "Sharanya (MS26)",
+            Editor: "Ashwani (MS25)"
+        },
+        slides: {
+            slide1: "../assests/MOTW/Nicotine/1.webp",
+            slide2: "../assests/MOTW/Nicotine/2.webp",
+            slide3: "../assests/MOTW/Nicotine/3.webp",
+            slide4: "../assests/MOTW/Nicotine/4.webp",
+            slide5: "../assests/MOTW/Nicotine/5.webp",
+            slide6: "../assests/MOTW/Nicotine/6.webp",
+            slide7: "../assests/MOTW/Nicotine/7.webp",
+            slide8: "../assests/MOTW/Nicotine/8.webp",
+            slide9: "../assests/MOTW/Nicotine/9.webp",
+            slide10: "../assests/MOTW/Nicotine/10.webp",
+            slide11: "../assests/MOTW/Nicotine/11.webp",
+            slide11: "../assests/MOTW/Nicotine/12.webp",
+            slide11: "../assests/MOTW/Nicotine/13.webp",
+            
+        },
+        pdfLink: drive.toDownload("https://drive.google.com/file/d/10i2QQn_KZ7sZbTdfzkLK7nB3j4SPmSUk/view?usp=sharing"),
+        "references": [
+            {
+                "linkTitle": "NCBI",
+                "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350241"
+                "linkTitle": "PubChem",
+                "link": "https://pubchem.ncbi.nlm.nih.gov/compound/Nicotine"
+            }
+        ]
+    },
     Taxol: {
         moleculeName: "Taxol",
         publishDate: "2026-12-07",
